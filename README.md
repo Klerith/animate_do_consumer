@@ -1,6 +1,14 @@
 # animate_do_consumer
 
-A new Flutter project.
+Proyecto Flutter creado para probar el paquete [`animate_do`](https://pub.dev/packages/animate_do).
+
+Este repositorio es únicamente el **consumer**: una app de pruebas que consume el paquete y sirve como entorno para experimentar con sus animaciones, validar comportamientos y revisar ejemplos de uso. La lógica del paquete vive en su propio repositorio; aquí solo se integra y se utiliza.
+
+## Propósito
+
+- Probar las animaciones que ofrece `animate_do`.
+- Servir como sandbox para nuevos cambios o ajustes antes de aplicarlos en proyectos reales.
+- Documentar ejemplos de uso del paquete.
 
 ## Getting Started
 
