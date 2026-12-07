@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:animate_do/animate_do.dart';
 
 void main() => runApp(const MyApp());
 
 class MyApp extends StatefulWidget {
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   State<MyApp> createState() => _MyAppState();
@@ -32,10 +32,10 @@ class _MyAppState extends State<MyApp> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: <Widget>[
-                RubberBand(
+                Square().moveTo(
+                  duration: const Duration(seconds: 2),
+                  top: 100,
                   animate: animate,
-                  loopDelay: const Duration(seconds: 2),
-                  child: const Square(),
                 ),
                 Square().rubberBand(
                   infinite: true,
@@ -62,7 +62,7 @@ class _MyAppState extends State<MyApp> {
 }
 
 class Square extends StatelessWidget {
-  const Square({Key? key}) : super(key: key);
+  const Square({super.key});
   @override
   Widget build(BuildContext context) {
     return Container(width: 50, height: 50, color: const Color(0xff67549B));
